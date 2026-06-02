@@ -1,0 +1,51 @@
+version: "3.8"
+services:
+  airflow-init:
+    build: .
+    env_file:
+      - .env
+    environment:
+      PYTHONPATH: /opt/airflow
+      AIRFLOW_HOME: /opt/airflow
+    volumes:
+      - ..:/opt/airflow
+      - ./dags:/opt/airflow/dags
+      - ./logs:/opt/airflow/logs
+      - ./plugins:/opt/airflow/plugins
+      - ./data:/opt/airflow/data
+      - ../requirements.txt:/opt/airflow/requirements.txt
+    command: bash -c "pip install --no-cache-dir -r /opt/airflow/requirements.txt && airflow db migrate && airflow users create --username admin --firstname Admin --lastname User --role Admin --email admin@example.com --password admin 2>/dev/null || true"
+
+  airflow-webserver:
+    build: .
+    env_file:
+      - .env
+    environment:
+      PYTHONPATH: /opt/airflow
+      AIRFLOW_HOME: /opt/airflow
+    volumes:
+      - ..:/opt/airflow
+      - ./dags:/opt/airflow/dags
+      - ./logs:/opt/airflow/logs
+      - ./plugins:/opt/airflow/plugins
+      - ./data:/opt/airflow/data
+      - ../requirements.txt:/opt/airflow/requirements.txt
+    ports:
+      - "8080:8080"
+    command: bash -c "pip install --no-cache-dir -r /opt/airflow/requirements.txt && airflow webserver"
+
+  airflow-scheduler:
+    build: .
+    env_file:
+      - .env
+    environment:
+      PYTHONPATH: /opt/airflow
+      AIRFLOW_HOME: /opt/airflow
+    volumes:
+      - ..:/opt/airflow
+      - ./dags:/opt/airflow/dags
+      - ./logs:/opt/airflow/logs
+      - ./plugins:/opt/airflow/plugins
+      - ./data:/opt/airflow/data
+      - ../requirements.txt:/opt/airflow/requirements.txt
+    command: bash -c "pip install --no-cache-dir -r /opt/airflow/requirements.txt && airflow scheduler"

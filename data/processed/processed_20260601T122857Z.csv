@@ -1,0 +1,9 @@
+city,timestamp,temp_c,humidity,pressure,wind_speed,weather,fetched_at,ingested_at
+London,1780058180,24.5,44,1022,2.68,"[Row(description='overcast clouds', icon='04d', id=804, main='Clouds')]",2026-05-29T12:48:36.804861Z,2026-06-01 20:28:57.811160
+Sydney,1780058402,14.12,69,1006,5.14,"[Row(description='overcast clouds', icon='04n', id=804, main='Clouds')]",2026-05-29T12:48:40.821778Z,2026-06-01 20:28:57.811160
+Sydney,1780316552,11.69,71,1011,3.6,"[Row(description='scattered clouds', icon='03n', id=802, main='Clouds')]",2026-06-01T12:28:43.442586Z,2026-06-01 20:28:57.811160
+London,1780316286,22.31,47,1013,5.14,"[Row(description='overcast clouds', icon='04d', id=804, main='Clouds')]",2026-06-01T12:28:38.795903Z,2026-06-01 20:28:57.811160
+Tokyo,1780058309,24.48,29,1005,6.17,"[Row(description='broken clouds', icon='04n', id=803, main='Clouds')]",2026-05-29T12:48:39.489222Z,2026-06-01 20:28:57.811160
+New York,1780316816,17.76,63,1014,2.57,"[Row(description='few clouds', icon='02d', id=801, main='Clouds')]",2026-06-01T12:28:40.323264Z,2026-06-01 20:28:57.811160
+New York,1780058864,16.86,62,1015,4.63,"[Row(description='clear sky', icon='01d', id=800, main='Clear')]",2026-05-29T12:48:38.146684Z,2026-06-01 20:28:57.811160
+Tokyo,1780316611,23.37,71,1018,7.72,"[Row(description='clear sky', icon='01n', id=800, main='Clear')]",2026-06-01T12:28:41.893053Z,2026-06-01 20:28:57.811160

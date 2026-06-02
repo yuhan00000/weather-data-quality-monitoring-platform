@@ -1,0 +1,82 @@
+2026-06-01 13:20:40,911 INFO pipeline - Starting pipeline for cities: ['London', 'New York', 'Tokyo', 'Sydney']
+2026-06-01 13:20:45,966 INFO pipeline - Starting pipeline for cities: ['London', 'New York', 'Tokyo', 'Sydney']
+2026-06-01 13:25:46,772 INFO pipeline - Starting pipeline for cities: ['London', 'New York', 'Tokyo', 'Sydney']
+2026-06-01 13:25:52,182 INFO pipeline - Starting pipeline for cities: ['London', 'New York', 'Tokyo', 'Sydney']
+2026-06-01 14:03:27,138 INFO pipeline - Starting pipeline for cities: ['London', 'New York', 'Tokyo', 'Sydney']
+2026-06-01 14:03:32,752 INFO pipeline.ingestion - Saved raw weather for London -> /opt/airflow/data/raw/London_20260601T140332Z.json
+2026-06-01 14:03:33,843 INFO pipeline.ingestion - Saved raw weather for New York -> /opt/airflow/data/raw/New_York_20260601T140333Z.json
+2026-06-01 14:03:34,922 INFO pipeline.ingestion - Saved raw weather for Tokyo -> /opt/airflow/data/raw/Tokyo_20260601T140334Z.json
+2026-06-01 14:03:35,995 INFO pipeline.ingestion - Saved raw weather for Sydney -> /opt/airflow/data/raw/Sydney_20260601T140335Z.json
+2026-06-01 14:03:36,997 INFO pipeline - Saved 4 raw files
+2026-06-01 14:03:38,956 INFO pipeline.transformation - Created transformed DataFrame with columns: ['city', 'timestamp', 'temp_c', 'humidity', 'pressure', 'wind_speed', 'weather', 'fetched_at', 'ingested_at']
+2026-06-01 14:03:40,648 INFO pipeline - Transformed raw data into Spark DataFrame with 4 rows
+2026-06-01 14:03:44,928 INFO pipeline.validation - Validation report: {'total_rows': 4, 'missing_values': {'city': 0, 'timestamp': 0, 'temp_c': 0, 'humidity': 0, 'pressure': 0, 'wind_speed': 0, 'weather': 0, 'fetched_at': 0, 'ingested_at': 0}, 'duplicate_rows': 0, 'invalid_temp_count': 0, 'invalid_humidity_count': 0, 'missing_columns': [], 'quality_score': 100, 'missing_values_sample': {}}
+2026-06-01 14:03:44,929 INFO pipeline - Validation completed. Quality score: 100
+2026-06-01 14:03:44,953 INFO pipeline.reporting - Saved quality report to /opt/airflow/data/reports/quality_report_20260601T140344Z.csv
+2026-06-01 14:03:44,955 ERROR pipeline.reporting - Failed to save processed data
+Traceback (most recent call last):
+  File "/opt/airflow/src/reporting/reporting.py", line 34, in save_processed_data
+    pdf = df.toPandas()
+          ^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/pyspark/sql/classic/dataframe.py", line 1816, in toPandas
+    return PandasConversionMixin.toPandas(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/pyspark/sql/pandas/conversion.py", line 70, in toPandas
+    require_minimum_pandas_version()
+  File "/home/airflow/.local/lib/python3.12/site-packages/pyspark/sql/pandas/utils.py", line 51, in require_minimum_pandas_version
+    raise PySparkImportError(
+pyspark.errors.exceptions.base.PySparkImportError: [UNSUPPORTED_PACKAGE_VERSION] Pandas >= 2.2.0 must be installed; however, your version is 2.1.4.
+2026-06-01 14:03:44,967 INFO pipeline - Pipeline completed successfully
+2026-06-01 14:03:45,110 INFO py4j.clientserver - Closing down clientserver connection
+2026-06-01 14:26:19,919 INFO pipeline - Starting pipeline for cities: ['London', 'New York', 'Tokyo', 'Sydney']
+2026-06-01 14:26:25,828 INFO pipeline.ingestion - Saved raw weather for London -> /opt/airflow/data/raw/London_20260601T142625Z.json
+2026-06-01 14:26:26,903 INFO pipeline.ingestion - Saved raw weather for New York -> /opt/airflow/data/raw/New_York_20260601T142626Z.json
+2026-06-01 14:26:27,980 INFO pipeline.ingestion - Saved raw weather for Tokyo -> /opt/airflow/data/raw/Tokyo_20260601T142627Z.json
+2026-06-01 14:26:29,059 INFO pipeline.ingestion - Saved raw weather for Sydney -> /opt/airflow/data/raw/Sydney_20260601T142629Z.json
+2026-06-01 14:26:30,060 INFO pipeline - Saved 4 raw files
+2026-06-01 14:26:33,144 INFO pipeline.transformation - Created transformed DataFrame with columns: ['city', 'timestamp', 'temp_c', 'humidity', 'pressure', 'wind_speed', 'weather', 'fetched_at', 'ingested_at']
+2026-06-01 14:26:35,028 INFO pipeline - Transformed raw data into Spark DataFrame with 12 rows
+2026-06-01 14:26:39,536 INFO pipeline.validation - Validation report: {'total_rows': 12, 'missing_values': {'city': 0, 'timestamp': 0, 'temp_c': 0, 'humidity': 0, 'pressure': 0, 'wind_speed': 0, 'weather': 0, 'fetched_at': 0, 'ingested_at': 0}, 'duplicate_rows': 0, 'invalid_temp_count': 0, 'invalid_humidity_count': 0, 'missing_columns': [], 'quality_score': 100, 'missing_values_sample': {}}
+2026-06-01 14:26:39,536 INFO pipeline - Validation completed. Quality score: 100
+2026-06-01 14:26:39,554 INFO pipeline.reporting - Saved quality report to /opt/airflow/data/reports/quality_report_20260601T142639Z.csv
+2026-06-01 14:26:39,560 ERROR pipeline.reporting - Failed to save processed data
+Traceback (most recent call last):
+  File "/opt/airflow/src/reporting/reporting.py", line 34, in save_processed_data
+    pdf = df.toPandas()
+          ^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/pyspark/sql/classic/dataframe.py", line 1816, in toPandas
+    return PandasConversionMixin.toPandas(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/pyspark/sql/pandas/conversion.py", line 70, in toPandas
+    require_minimum_pandas_version()
+  File "/home/airflow/.local/lib/python3.12/site-packages/pyspark/sql/pandas/utils.py", line 51, in require_minimum_pandas_version
+    raise PySparkImportError(
+pyspark.errors.exceptions.base.PySparkImportError: [UNSUPPORTED_PACKAGE_VERSION] Pandas >= 2.2.0 must be installed; however, your version is 2.1.4.
+2026-06-01 14:26:39,587 INFO pipeline - Pipeline completed successfully
+2026-06-01 14:26:40,045 INFO py4j.clientserver - Closing down clientserver connection
+2026-06-01 14:26:45,597 INFO pipeline - Starting pipeline for cities: ['London', 'New York', 'Tokyo', 'Sydney']
+2026-06-01 14:26:51,177 INFO pipeline.ingestion - Saved raw weather for London -> /opt/airflow/data/raw/London_20260601T142651Z.json
+2026-06-01 14:26:52,262 INFO pipeline.ingestion - Saved raw weather for New York -> /opt/airflow/data/raw/New_York_20260601T142652Z.json
+2026-06-01 14:26:53,341 INFO pipeline.ingestion - Saved raw weather for Tokyo -> /opt/airflow/data/raw/Tokyo_20260601T142653Z.json
+2026-06-01 14:26:54,426 INFO pipeline.ingestion - Saved raw weather for Sydney -> /opt/airflow/data/raw/Sydney_20260601T142654Z.json
+2026-06-01 14:26:55,428 INFO pipeline - Saved 4 raw files
+2026-06-01 14:26:58,066 INFO pipeline.transformation - Created transformed DataFrame with columns: ['city', 'timestamp', 'temp_c', 'humidity', 'pressure', 'wind_speed', 'weather', 'fetched_at', 'ingested_at']
+2026-06-01 14:26:59,786 INFO pipeline - Transformed raw data into Spark DataFrame with 16 rows
+2026-06-01 14:27:04,065 INFO pipeline.validation - Validation report: {'total_rows': 16, 'missing_values': {'city': 0, 'timestamp': 0, 'temp_c': 0, 'humidity': 0, 'pressure': 0, 'wind_speed': 0, 'weather': 0, 'fetched_at': 0, 'ingested_at': 0}, 'duplicate_rows': 0, 'invalid_temp_count': 0, 'invalid_humidity_count': 0, 'missing_columns': [], 'quality_score': 100, 'missing_values_sample': {}}
+2026-06-01 14:27:04,065 INFO pipeline - Validation completed. Quality score: 100
+2026-06-01 14:27:04,077 INFO pipeline.reporting - Saved quality report to /opt/airflow/data/reports/quality_report_20260601T142704Z.csv
+2026-06-01 14:27:04,081 ERROR pipeline.reporting - Failed to save processed data
+Traceback (most recent call last):
+  File "/opt/airflow/src/reporting/reporting.py", line 34, in save_processed_data
+    pdf = df.toPandas()
+          ^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/pyspark/sql/classic/dataframe.py", line 1816, in toPandas
+    return PandasConversionMixin.toPandas(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/pyspark/sql/pandas/conversion.py", line 70, in toPandas
+    require_minimum_pandas_version()
+  File "/home/airflow/.local/lib/python3.12/site-packages/pyspark/sql/pandas/utils.py", line 51, in require_minimum_pandas_version
+    raise PySparkImportError(
+pyspark.errors.exceptions.base.PySparkImportError: [UNSUPPORTED_PACKAGE_VERSION] Pandas >= 2.2.0 must be installed; however, your version is 2.1.4.
+2026-06-01 14:27:04,088 INFO pipeline - Pipeline completed successfully
+2026-06-01 14:27:04,561 INFO py4j.clientserver - Closing down clientserver connection

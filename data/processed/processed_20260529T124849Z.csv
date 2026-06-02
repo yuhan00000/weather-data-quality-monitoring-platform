@@ -1,0 +1,5 @@
+city,timestamp,temp_c,humidity,pressure,wind_speed,weather,fetched_at,ingested_at
+London,1780058180,24.5,44,1022,2.68,"[Row(description='overcast clouds', icon='04d', id=804, main='Clouds')]",2026-05-29T12:48:36.804861Z,2026-05-29 20:48:49.500747
+Sydney,1780058402,14.12,69,1006,5.14,"[Row(description='overcast clouds', icon='04n', id=804, main='Clouds')]",2026-05-29T12:48:40.821778Z,2026-05-29 20:48:49.500747
+Tokyo,1780058309,24.48,29,1005,6.17,"[Row(description='broken clouds', icon='04n', id=803, main='Clouds')]",2026-05-29T12:48:39.489222Z,2026-05-29 20:48:49.500747
+New York,1780058864,16.86,62,1015,4.63,"[Row(description='clear sky', icon='01d', id=800, main='Clear')]",2026-05-29T12:48:38.146684Z,2026-05-29 20:48:49.500747

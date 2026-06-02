@@ -1,0 +1,6 @@
+requests
+pyspark
+pandas
+streamlit
+python-dotenv
+pyyaml

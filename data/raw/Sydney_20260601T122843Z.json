@@ -1,0 +1,46 @@
+{
+  "coord": {
+    "lon": 151.2073,
+    "lat": -33.8679
+  },
+  "weather": [
+    {
+      "id": 802,
+      "main": "Clouds",
+      "description": "scattered clouds",
+      "icon": "03n"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 11.69,
+    "feels_like": 10.77,
+    "temp_min": 9.66,
+    "temp_max": 12.61,
+    "pressure": 1011,
+    "humidity": 71,
+    "sea_level": 1011,
+    "grnd_level": 1006
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 3.6,
+    "deg": 330
+  },
+  "clouds": {
+    "all": 50
+  },
+  "dt": 1780316552,
+  "sys": {
+    "type": 2,
+    "id": 2010638,
+    "country": "AU",
+    "sunrise": 1780260691,
+    "sunset": 1780296880
+  },
+  "timezone": 36000,
+  "id": 2147714,
+  "name": "Sydney",
+  "cod": 200,
+  "_fetched_at": "2026-06-01T12:28:43.442586Z"
+}

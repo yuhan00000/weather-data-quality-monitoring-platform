@@ -1,0 +1,136 @@
+[2026-06-01T14:03:24.554+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-06-01T14:03:24.571+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: weather_data_quality_pipeline.run_main_pipeline manual__2026-06-01T14:03:20.293818+00:00 [queued]>
+[2026-06-01T14:03:24.582+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: weather_data_quality_pipeline.run_main_pipeline manual__2026-06-01T14:03:20.293818+00:00 [queued]>
+[2026-06-01T14:03:24.583+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 2
+[2026-06-01T14:03:24.611+0000] {taskinstance.py:2889} INFO - Executing <Task(BashOperator): run_main_pipeline> on 2026-06-01 14:03:20.293818+00:00
+[2026-06-01T14:03:24.616+0000] {standard_task_runner.py:72} INFO - Started process 84 to run task
+[2026-06-01T14:03:24.620+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'weather_data_quality_pipeline', 'run_main_pipeline', 'manual__2026-06-01T14:03:20.293818+00:00', '--job-id', '7', '--raw', '--subdir', 'DAGS_FOLDER/weather_pipeline_dag.py', '--cfg-path', '/tmp/tmp6m58okmh']
+[2026-06-01T14:03:24.622+0000] {standard_task_runner.py:105} INFO - Job 7: Subtask run_main_pipeline
+[2026-06-01T14:03:24.652+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/settings.py:209 DeprecationWarning: The sql_alchemy_conn option in [core] has been moved to the sql_alchemy_conn option in [database] - the old setting has been used, but please update your config.
+[2026-06-01T14:03:24.711+0000] {task_command.py:467} INFO - Running <TaskInstance: weather_data_quality_pipeline.run_main_pipeline manual__2026-06-01T14:03:20.293818+00:00 [running]> on host 30e839f8a09e
+[2026-06-01T14:03:24.820+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='weather_data_quality_pipeline' AIRFLOW_CTX_TASK_ID='run_main_pipeline' AIRFLOW_CTX_EXECUTION_DATE='2026-06-01T14:03:20.293818+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-01T14:03:20.293818+00:00'
+[2026-06-01T14:03:24.821+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2026-06-01T14:03:24.867+0000] {subprocess.py:78} INFO - Tmp dir root location: /tmp
+[2026-06-01T14:03:24.868+0000] {subprocess.py:88} INFO - Running command: ['/usr/bin/bash', '-c', 'cd /opt/airflow && python main.py']
+[2026-06-01T14:03:24.875+0000] {subprocess.py:99} INFO - Output:
+[2026-06-01T14:03:27.138+0000] {subprocess.py:106} INFO - 2026-06-01 14:03:27,138 INFO pipeline - Starting pipeline for cities: ['London', 'New York', 'Tokyo', 'Sydney']
+[2026-06-01T14:03:27.415+0000] {subprocess.py:106} INFO - WARNING: Using incubator modules: jdk.incubator.vector
+[2026-06-01T14:03:28.990+0000] {subprocess.py:106} INFO - Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+[2026-06-01T14:03:28.992+0000] {subprocess.py:106} INFO - Setting default log level to "WARN".
+[2026-06-01T14:03:28.992+0000] {subprocess.py:106} INFO - To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+[2026-06-01T14:03:29.388+0000] {subprocess.py:106} INFO - 26/06/01 14:03:29 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[2026-06-01T14:03:32.752+0000] {subprocess.py:106} INFO - 2026-06-01 14:03:32,752 INFO pipeline.ingestion - Saved raw weather for London -> /opt/airflow/data/raw/London_20260601T140332Z.json
+[2026-06-01T14:03:33.843+0000] {subprocess.py:106} INFO - 2026-06-01 14:03:33,843 INFO pipeline.ingestion - Saved raw weather for New York -> /opt/airflow/data/raw/New_York_20260601T140333Z.json
+[2026-06-01T14:03:34.923+0000] {subprocess.py:106} INFO - 2026-06-01 14:03:34,922 INFO pipeline.ingestion - Saved raw weather for Tokyo -> /opt/airflow/data/raw/Tokyo_20260601T140334Z.json
+[2026-06-01T14:03:35.996+0000] {subprocess.py:106} INFO - 2026-06-01 14:03:35,995 INFO pipeline.ingestion - Saved raw weather for Sydney -> /opt/airflow/data/raw/Sydney_20260601T140335Z.json
+[2026-06-01T14:03:36.997+0000] {subprocess.py:106} INFO - 2026-06-01 14:03:36,997 INFO pipeline - Saved 4 raw files
+[2026-06-01T14:03:37.612+0000] {subprocess.py:106} INFO - 26/06/01 14:03:37 WARN FileStreamSink: Assume no metadata directory. Error while looking for metadata directory in the path: /opt/airflow/data/raw/*.json.
+[2026-06-01T14:03:37.613+0000] {subprocess.py:106} INFO - java.io.FileNotFoundException: File /opt/airflow/data/raw/*.json does not exist
+[2026-06-01T14:03:37.614+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.fs.RawLocalFileSystem.deprecatedGetFileStatus(RawLocalFileSystem.java:980)
+[2026-06-01T14:03:37.614+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.fs.RawLocalFileSystem.getFileLinkStatusInternal(RawLocalFileSystem.java:1301)
+[2026-06-01T14:03:37.615+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.fs.RawLocalFileSystem.getFileStatus(RawLocalFileSystem.java:970)
+[2026-06-01T14:03:37.615+0000] {subprocess.py:106} INFO - 	at org.apache.hadoop.fs.FilterFileSystem.getFileStatus(FilterFileSystem.java:462)
+[2026-06-01T14:03:37.616+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.execution.streaming.sinks.FileStreamSink$.hasMetadata(FileStreamSink.scala:58)
+[2026-06-01T14:03:37.617+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.execution.datasources.DataSource.resolveRelation(DataSource.scala:384)
+[2026-06-01T14:03:37.617+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.analysis.ResolveDataSource.org$apache$spark$sql$catalyst$analysis$ResolveDataSource$$loadV1BatchSource(ResolveDataSource.scala:143)
+[2026-06-01T14:03:37.619+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.analysis.ResolveDataSource$$anonfun$apply$1.$anonfun$applyOrElse$2(ResolveDataSource.scala:61)
+[2026-06-01T14:03:37.619+0000] {subprocess.py:106} INFO - 	at scala.Option.getOrElse(Option.scala:201)
+[2026-06-01T14:03:37.620+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.analysis.ResolveDataSource$$anonfun$apply$1.applyOrElse(ResolveDataSource.scala:61)
+[2026-06-01T14:03:37.620+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.analysis.ResolveDataSource$$anonfun$apply$1.applyOrElse(ResolveDataSource.scala:45)
+[2026-06-01T14:03:37.621+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$3(AnalysisHelper.scala:139)
+[2026-06-01T14:03:37.621+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.trees.CurrentOrigin$.withOrigin(origin.scala:107)
+[2026-06-01T14:03:37.622+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$1(AnalysisHelper.scala:139)
+[2026-06-01T14:03:37.622+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper.scala:416)
+[2026-06-01T14:03:37.623+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning(AnalysisHelper.scala:135)
+[2026-06-01T14:03:37.623+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning$(AnalysisHelper.scala:131)
+[2026-06-01T14:03:37.623+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUpWithPruning(LogicalPlan.scala:37)
+[2026-06-01T14:03:37.624+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUp(AnalysisHelper.scala:112)
+[2026-06-01T14:03:37.624+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUp$(AnalysisHelper.scala:111)
+[2026-06-01T14:03:37.625+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUp(LogicalPlan.scala:37)
+[2026-06-01T14:03:37.625+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.analysis.ResolveDataSource.apply(ResolveDataSource.scala:45)
+[2026-06-01T14:03:37.626+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.analysis.ResolveDataSource.apply(ResolveDataSource.scala:43)
+[2026-06-01T14:03:37.626+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$2(RuleExecutor.scala:248)
+[2026-06-01T14:03:37.626+0000] {subprocess.py:106} INFO - 	at scala.collection.LinearSeqOps.foldLeft(LinearSeq.scala:183)
+[2026-06-01T14:03:37.627+0000] {subprocess.py:106} INFO - 	at scala.collection.LinearSeqOps.foldLeft$(LinearSeq.scala:179)
+[2026-06-01T14:03:37.627+0000] {subprocess.py:106} INFO - 	at scala.collection.immutable.List.foldLeft(List.scala:79)
+[2026-06-01T14:03:37.628+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$1(RuleExecutor.scala:245)
+[2026-06-01T14:03:37.628+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$1$adapted(RuleExecutor.scala:237)
+[2026-06-01T14:03:37.628+0000] {subprocess.py:106} INFO - 	at scala.collection.immutable.List.foreach(List.scala:323)
+[2026-06-01T14:03:37.629+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.rules.RuleExecutor.execute(RuleExecutor.scala:237)
+[2026-06-01T14:03:37.629+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.analysis.Analyzer.org$apache$spark$sql$catalyst$analysis$Analyzer$$executeSameContext(Analyzer.scala:343)
+[2026-06-01T14:03:37.630+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$execute$1(Analyzer.scala:339)
+[2026-06-01T14:03:37.632+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.analysis.AnalysisContext$.withNewAnalysisContext(Analyzer.scala:224)
+[2026-06-01T14:03:37.633+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.analysis.Analyzer.execute(Analyzer.scala:339)
+[2026-06-01T14:03:37.634+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.analysis.Analyzer.execute(Analyzer.scala:289)
+[2026-06-01T14:03:37.635+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$executeAndTrack$1(RuleExecutor.scala:207)
+[2026-06-01T14:03:37.636+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.QueryPlanningTracker$.withTracker(QueryPlanningTracker.scala:89)
+[2026-06-01T14:03:37.637+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.rules.RuleExecutor.executeAndTrack(RuleExecutor.scala:207)
+[2026-06-01T14:03:37.637+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.resolveInFixedPoint(HybridAnalyzer.scala:236)
+[2026-06-01T14:03:37.637+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.$anonfun$apply$1(HybridAnalyzer.scala:91)
+[2026-06-01T14:03:37.638+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.withTrackedAnalyzerBridgeState(HybridAnalyzer.scala:122)
+[2026-06-01T14:03:37.638+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.apply(HybridAnalyzer.scala:84)
+[2026-06-01T14:03:37.639+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$1(Analyzer.scala:322)
+[2026-06-01T14:03:37.639+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.markInAnalyzer(AnalysisHelper.scala:423)
+[2026-06-01T14:03:37.640+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.analysis.Analyzer.executeAndCheck(Analyzer.scala:322)
+[2026-06-01T14:03:37.640+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$2(QueryExecution.scala:139)
+[2026-06-01T14:03:37.640+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.catalyst.QueryPlanningTracker.measurePhase(QueryPlanningTracker.scala:148)
+[2026-06-01T14:03:37.641+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$2(QueryExecution.scala:330)
+[2026-06-01T14:03:37.641+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.execution.QueryExecution$.withInternalError(QueryExecution.scala:717)
+[2026-06-01T14:03:37.642+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$1(QueryExecution.scala:330)
+[2026-06-01T14:03:37.642+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:804)
+[2026-06-01T14:03:37.643+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.execution.QueryExecution.executePhase(QueryExecution.scala:329)
+[2026-06-01T14:03:37.643+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$1(QueryExecution.scala:139)
+[2026-06-01T14:03:37.644+0000] {subprocess.py:106} INFO - 	at scala.util.Try$.apply(Try.scala:217)
+[2026-06-01T14:03:37.644+0000] {subprocess.py:106} INFO - 	at org.apache.spark.util.Utils$.doTryWithCallerStacktrace(Utils.scala:1392)
+[2026-06-01T14:03:37.644+0000] {subprocess.py:106} INFO - 	at org.apache.spark.util.LazyTry.tryT$lzycompute(LazyTry.scala:46)
+[2026-06-01T14:03:37.645+0000] {subprocess.py:106} INFO - 	at org.apache.spark.util.LazyTry.tryT(LazyTry.scala:46)
+[2026-06-01T14:03:37.646+0000] {subprocess.py:106} INFO - 	at org.apache.spark.util.LazyTry.get(LazyTry.scala:58)
+[2026-06-01T14:03:37.646+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.execution.QueryExecution.analyzed(QueryExecution.scala:150)
+[2026-06-01T14:03:37.647+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.execution.QueryExecution.assertAnalyzed(QueryExecution.scala:90)
+[2026-06-01T14:03:37.647+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.classic.Dataset$.$anonfun$ofRows$1(Dataset.scala:114)
+[2026-06-01T14:03:37.648+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:804)
+[2026-06-01T14:03:37.648+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.classic.Dataset$.ofRows(Dataset.scala:112)
+[2026-06-01T14:03:37.649+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.classic.DataFrameReader.load(DataFrameReader.scala:108)
+[2026-06-01T14:03:37.649+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.classic.DataFrameReader.load(DataFrameReader.scala:57)
+[2026-06-01T14:03:37.650+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.DataFrameReader.json(DataFrameReader.scala:296)
+[2026-06-01T14:03:37.651+0000] {subprocess.py:106} INFO - 	at org.apache.spark.sql.classic.DataFrameReader.json(DataFrameReader.scala:149)
+[2026-06-01T14:03:37.652+0000] {subprocess.py:106} INFO - 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+[2026-06-01T14:03:37.652+0000] {subprocess.py:106} INFO - 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+[2026-06-01T14:03:37.653+0000] {subprocess.py:106} INFO - 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+[2026-06-01T14:03:37.653+0000] {subprocess.py:106} INFO - 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+[2026-06-01T14:03:37.654+0000] {subprocess.py:106} INFO - 	at py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)
+[2026-06-01T14:03:37.654+0000] {subprocess.py:106} INFO - 	at py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)
+[2026-06-01T14:03:37.655+0000] {subprocess.py:106} INFO - 	at py4j.Gateway.invoke(Gateway.java:282)
+[2026-06-01T14:03:37.655+0000] {subprocess.py:106} INFO - 	at py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)
+[2026-06-01T14:03:37.656+0000] {subprocess.py:106} INFO - 	at py4j.commands.CallCommand.execute(CallCommand.java:79)
+[2026-06-01T14:03:37.656+0000] {subprocess.py:106} INFO - 	at py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:184)
+[2026-06-01T14:03:37.657+0000] {subprocess.py:106} INFO - 	at py4j.ClientServerConnection.run(ClientServerConnection.java:108)
+[2026-06-01T14:03:37.657+0000] {subprocess.py:106} INFO - 	at java.base/java.lang.Thread.run(Thread.java:840)
+[2026-06-01T14:03:38.956+0000] {subprocess.py:106} INFO - 2026-06-01 14:03:38,956 INFO pipeline.transformation - Created transformed DataFrame with columns: ['city', 'timestamp', 'temp_c', 'humidity', 'pressure', 'wind_speed', 'weather', 'fetched_at', 'ingested_at']
+[2026-06-01T14:03:40.648+0000] {subprocess.py:106} INFO - 2026-06-01 14:03:40,648 INFO pipeline - Transformed raw data into Spark DataFrame with 4 rows
+[2026-06-01T14:03:44.928+0000] {subprocess.py:106} INFO - 2026-06-01 14:03:44,928 INFO pipeline.validation - Validation report: {'total_rows': 4, 'missing_values': {'city': 0, 'timestamp': 0, 'temp_c': 0, 'humidity': 0, 'pressure': 0, 'wind_speed': 0, 'weather': 0, 'fetched_at': 0, 'ingested_at': 0}, 'duplicate_rows': 0, 'invalid_temp_count': 0, 'invalid_humidity_count': 0, 'missing_columns': [], 'quality_score': 100, 'missing_values_sample': {}}
+[2026-06-01T14:03:44.929+0000] {subprocess.py:106} INFO - 2026-06-01 14:03:44,929 INFO pipeline - Validation completed. Quality score: 100
+[2026-06-01T14:03:44.930+0000] {subprocess.py:106} INFO - /opt/airflow/main.py:58: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+[2026-06-01T14:03:44.931+0000] {subprocess.py:106} INFO -   timestamp = datetime.utcnow().strftime("%Y%m%dT%H%M%SZ")
+[2026-06-01T14:03:44.953+0000] {subprocess.py:106} INFO - 2026-06-01 14:03:44,953 INFO pipeline.reporting - Saved quality report to /opt/airflow/data/reports/quality_report_20260601T140344Z.csv
+[2026-06-01T14:03:44.966+0000] {subprocess.py:106} INFO - 2026-06-01 14:03:44,955 ERROR pipeline.reporting - Failed to save processed data
+[2026-06-01T14:03:44.968+0000] {subprocess.py:106} INFO - Traceback (most recent call last):
+[2026-06-01T14:03:44.969+0000] {subprocess.py:106} INFO -   File "/opt/airflow/src/reporting/reporting.py", line 34, in save_processed_data
+[2026-06-01T14:03:44.969+0000] {subprocess.py:106} INFO -     pdf = df.toPandas()
+[2026-06-01T14:03:44.970+0000] {subprocess.py:106} INFO -           ^^^^^^^^^^^^^
+[2026-06-01T14:03:44.971+0000] {subprocess.py:106} INFO -   File "/home/airflow/.local/lib/python3.12/site-packages/pyspark/sql/classic/dataframe.py", line 1816, in toPandas
+[2026-06-01T14:03:44.971+0000] {subprocess.py:106} INFO -     return PandasConversionMixin.toPandas(self)
+[2026-06-01T14:03:44.972+0000] {subprocess.py:106} INFO -            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-06-01T14:03:44.973+0000] {subprocess.py:106} INFO -   File "/home/airflow/.local/lib/python3.12/site-packages/pyspark/sql/pandas/conversion.py", line 70, in toPandas
+[2026-06-01T14:03:44.973+0000] {subprocess.py:106} INFO -     require_minimum_pandas_version()
+[2026-06-01T14:03:44.974+0000] {subprocess.py:106} INFO -   File "/home/airflow/.local/lib/python3.12/site-packages/pyspark/sql/pandas/utils.py", line 51, in require_minimum_pandas_version
+[2026-06-01T14:03:44.974+0000] {subprocess.py:106} INFO -     raise PySparkImportError(
+[2026-06-01T14:03:44.975+0000] {subprocess.py:106} INFO - pyspark.errors.exceptions.base.PySparkImportError: [UNSUPPORTED_PACKAGE_VERSION] Pandas >= 2.2.0 must be installed; however, your version is 2.1.4.
+[2026-06-01T14:03:44.975+0000] {subprocess.py:106} INFO - 2026-06-01 14:03:44,967 INFO pipeline - Pipeline completed successfully
+[2026-06-01T14:03:45.110+0000] {subprocess.py:106} INFO - 2026-06-01 14:03:45,110 INFO py4j.clientserver - Closing down clientserver connection
+[2026-06-01T14:03:45.595+0000] {subprocess.py:110} INFO - Command exited with return code 0
+[2026-06-01T14:03:45.638+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2026-06-01T14:03:45.639+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=weather_data_quality_pipeline, task_id=run_main_pipeline, run_id=manual__2026-06-01T14:03:20.293818+00:00, execution_date=20260601T140320, start_date=20260601T140324, end_date=20260601T140345
+[2026-06-01T14:03:45.707+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-06-01T14:03:45.724+0000] {taskinstance.py:3895} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-06-01T14:03:45.725+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

@@ -1,0 +1,46 @@
+{
+  "coord": {
+    "lon": 139.6917,
+    "lat": 35.6895
+  },
+  "weather": [
+    {
+      "id": 803,
+      "main": "Clouds",
+      "description": "broken clouds",
+      "icon": "04n"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 24.48,
+    "feels_like": 23.74,
+    "temp_min": 23.14,
+    "temp_max": 25.35,
+    "pressure": 1005,
+    "humidity": 29,
+    "sea_level": 1005,
+    "grnd_level": 1003
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 6.17,
+    "deg": 360
+  },
+  "clouds": {
+    "all": 75
+  },
+  "dt": 1780058309,
+  "sys": {
+    "type": 2,
+    "id": 2044139,
+    "country": "JP",
+    "sunrise": 1779996494,
+    "sunset": 1780048155
+  },
+  "timezone": 32400,
+  "id": 1850144,
+  "name": "Tokyo",
+  "cod": 200,
+  "_fetched_at": "2026-05-29T12:48:39.489222Z"
+}

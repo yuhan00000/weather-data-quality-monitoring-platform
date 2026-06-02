@@ -1,0 +1,28 @@
+2026-05-29 20:48:14,511 INFO pipeline - Starting pipeline for cities: ['London', 'New York', 'Tokyo', 'Sydney']
+2026-05-29 20:48:36,806 INFO pipeline.ingestion - Saved raw weather for London -> C:\Users\User\Downloads\self_learning_project\Data_Quality_Monitoring_Dashboard\data\raw\London_20260529T124836Z.json
+2026-05-29 20:48:38,147 INFO pipeline.ingestion - Saved raw weather for New York -> C:\Users\User\Downloads\self_learning_project\Data_Quality_Monitoring_Dashboard\data\raw\New_York_20260529T124838Z.json
+2026-05-29 20:48:39,492 INFO pipeline.ingestion - Saved raw weather for Tokyo -> C:\Users\User\Downloads\self_learning_project\Data_Quality_Monitoring_Dashboard\data\raw\Tokyo_20260529T124839Z.json
+2026-05-29 20:48:40,822 INFO pipeline.ingestion - Saved raw weather for Sydney -> C:\Users\User\Downloads\self_learning_project\Data_Quality_Monitoring_Dashboard\data\raw\Sydney_20260529T124840Z.json
+2026-05-29 20:48:41,827 INFO pipeline - Saved 4 raw files
+2026-05-29 20:48:44,072 INFO pipeline.transformation - Created transformed DataFrame with columns: ['city', 'timestamp', 'temp_c', 'humidity', 'pressure', 'wind_speed', 'weather', 'fetched_at', 'ingested_at']
+2026-05-29 20:48:45,855 INFO pipeline - Transformed raw data into Spark DataFrame with 4 rows
+2026-05-29 20:48:49,434 INFO pipeline.validation - Validation report: {'total_rows': 4, 'missing_values': {'city': 0, 'timestamp': 0, 'temp_c': 0, 'humidity': 0, 'pressure': 0, 'wind_speed': 0, 'weather': 0, 'fetched_at': 0, 'ingested_at': 0}, 'duplicate_rows': 0, 'invalid_temp_count': 0, 'invalid_humidity_count': 0, 'missing_columns': [], 'quality_score': 100, 'missing_values_sample': {}}
+2026-05-29 20:48:49,434 INFO pipeline - Validation completed. Quality score: 100
+2026-05-29 20:48:49,476 INFO pipeline.reporting - Saved quality report to C:\Users\User\Downloads\self_learning_project\Data_Quality_Monitoring_Dashboard\data\reports\quality_report_20260529T124849Z.csv
+2026-05-29 20:48:49,944 INFO pipeline.reporting - Saved processed data to C:\Users\User\Downloads\self_learning_project\Data_Quality_Monitoring_Dashboard\data\processed\processed_20260529T124849Z.csv
+2026-05-29 20:48:49,945 INFO pipeline - Pipeline completed successfully
+2026-05-29 20:48:50,473 INFO py4j.clientserver - Closing down clientserver connection
+2026-06-01 20:28:09,677 INFO pipeline - Starting pipeline for cities: ['London', 'New York', 'Tokyo', 'Sydney']
+2026-06-01 20:28:38,798 INFO pipeline.ingestion - Saved raw weather for London -> C:\Users\User\Downloads\self_learning_project\Data_Quality_Monitoring_Dashboard\data\raw\London_20260601T122838Z.json
+2026-06-01 20:28:40,325 INFO pipeline.ingestion - Saved raw weather for New York -> C:\Users\User\Downloads\self_learning_project\Data_Quality_Monitoring_Dashboard\data\raw\New_York_20260601T122840Z.json
+2026-06-01 20:28:41,894 INFO pipeline.ingestion - Saved raw weather for Tokyo -> C:\Users\User\Downloads\self_learning_project\Data_Quality_Monitoring_Dashboard\data\raw\Tokyo_20260601T122841Z.json
+2026-06-01 20:28:43,443 INFO pipeline.ingestion - Saved raw weather for Sydney -> C:\Users\User\Downloads\self_learning_project\Data_Quality_Monitoring_Dashboard\data\raw\Sydney_20260601T122843Z.json
+2026-06-01 20:28:44,446 INFO pipeline - Saved 4 raw files
+2026-06-01 20:28:48,951 INFO pipeline.transformation - Created transformed DataFrame with columns: ['city', 'timestamp', 'temp_c', 'humidity', 'pressure', 'wind_speed', 'weather', 'fetched_at', 'ingested_at']
+2026-06-01 20:28:52,327 INFO pipeline - Transformed raw data into Spark DataFrame with 8 rows
+2026-06-01 20:28:57,650 INFO pipeline.validation - Validation report: {'total_rows': 8, 'missing_values': {'city': 0, 'timestamp': 0, 'temp_c': 0, 'humidity': 0, 'pressure': 0, 'wind_speed': 0, 'weather': 0, 'fetched_at': 0, 'ingested_at': 0}, 'duplicate_rows': 0, 'invalid_temp_count': 0, 'invalid_humidity_count': 0, 'missing_columns': [], 'quality_score': 100, 'missing_values_sample': {}}
+2026-06-01 20:28:57,650 INFO pipeline - Validation completed. Quality score: 100
+2026-06-01 20:28:57,729 INFO pipeline.reporting - Saved quality report to C:\Users\User\Downloads\self_learning_project\Data_Quality_Monitoring_Dashboard\data\reports\quality_report_20260601T122857Z.csv
+2026-06-01 20:28:58,598 INFO pipeline.reporting - Saved processed data to C:\Users\User\Downloads\self_learning_project\Data_Quality_Monitoring_Dashboard\data\processed\processed_20260601T122857Z.csv
+2026-06-01 20:28:58,599 INFO pipeline - Pipeline completed successfully
+2026-06-01 20:28:59,171 INFO py4j.clientserver - Closing down clientserver connection
